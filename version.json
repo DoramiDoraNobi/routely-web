@@ -1,0 +1,139 @@
+{
+    "app":  {
+                "name":  "Routely",
+                "packageId":  "com.example.routely",
+                "versionName":  "1.0",
+                "versionCode":  1,
+                "displayVersion":  "v1.0 (Build 1)",
+                "minSdk":  26,
+                "minAndroid":  "Android 8.0+",
+                "targetSdk":  36
+            },
+    "apk":  {
+                "fileName":  "Routely-v1.0-b1.apk",
+                "downloadUrl":  "downloads/routely.apk",
+                "sizeBytes":  72381128,
+                "sizeFormatted":  "69 MB",
+                "sha256":  "c27d4f1c6b72bb0bf8d43a8ee3419abc23779581bc94d9be8daa0a69f397be9b",
+                "sha256Short":  "c27d4f1c6b72",
+                "buildType":  "debug",
+                "builtAtIso":  "2026-11-13T09:32:58+07:00",
+                "builtAtFormatted":  "13 Nov 2026, 09:32 WIB"
+            },
+    "syncedAtIso":  "2026-12-02T11:55:57+07:00",
+    "syncedAtFormatted":  "2 Des 2026, 11:55 WIB",
+    "totalReleases":  6,
+    "latestRelease":  {
+                          "date":  "2026-11-13",
+                          "dateFormatted":  "13 Nov 2026",
+                          "title":  "💧 Intelligent Hydration \u0026 Fueling Cue Engine, Water Stop Waypoints in GPX 1.1 \u0026 Interactive Cockpit HUD",
+                          "highlights":  [
+                                             "Mesin Cerdas Hidrasi \u0026 Nutrisi Lari (HydrationFuelingEngine.kt)",
+                                             "Integrasi Tracking \u0026 Telemetri (TrackingEngine.kt, TrackingManager.kt, \u0026 RouteModels.kt)",
+                                             "Hands-Free Voice Hydration Cues (AudioCueManager.kt \u0026 TrackingManager.kt)",
+                                             "Water Stop Waypoints pada GPX 1.1 Exporter (GpxExporter.kt)",
+                                             "Interactive Rehydration \u0026 Nutrition HUD di Cockpit Lari (MapScreen.kt)",
+                                             "Lock Screen Real-Time Notification (TrackingService.kt)"
+                                         ],
+                          "verification":  [
+                                               "testDebugUnitTest: BUILD SUCCESSFUL (38 unit tests \u0026 stress tests lulus 100%, 0 failures).",
+                                               "assembleDebug: BUILD SUCCESSFUL (app-debug.apk berhasil terkompilasi bebas error dalam 12 detik)."
+                                           ]
+                      },
+    "releases":  [
+                     {
+                         "date":  "2026-11-13",
+                         "dateFormatted":  "13 Nov 2026",
+                         "title":  "💧 Intelligent Hydration \u0026 Fueling Cue Engine, Water Stop Waypoints in GPX 1.1 \u0026 Interactive Cockpit HUD",
+                         "highlights":  [
+                                            "Mesin Cerdas Hidrasi \u0026 Nutrisi Lari (HydrationFuelingEngine.kt)",
+                                            "Integrasi Tracking \u0026 Telemetri (TrackingEngine.kt, TrackingManager.kt, \u0026 RouteModels.kt)",
+                                            "Hands-Free Voice Hydration Cues (AudioCueManager.kt \u0026 TrackingManager.kt)",
+                                            "Water Stop Waypoints pada GPX 1.1 Exporter (GpxExporter.kt)",
+                                            "Interactive Rehydration \u0026 Nutrition HUD di Cockpit Lari (MapScreen.kt)",
+                                            "Lock Screen Real-Time Notification (TrackingService.kt)"
+                                        ],
+                         "verification":  [
+                                              "testDebugUnitTest: BUILD SUCCESSFUL (38 unit tests \u0026 stress tests lulus 100%, 0 failures).",
+                                              "assembleDebug: BUILD SUCCESSFUL (app-debug.apk berhasil terkompilasi bebas error dalam 12 detik)."
+                                          ]
+                     },
+                     {
+                         "date":  "2026-11-12",
+                         "dateFormatted":  "12 Nov 2026",
+                         "title":  "🧭 Heading \u0026 Compass Return Guidance, Dynamic Course ETA Predictor, Universal GPX 1.1 Exporter \u0026 Quick SOS Alert",
+                         "highlights":  [
+                                            "Mesin Return-to-Route Azimuth \u0026 Heading Guidance (RouteNavigationEngine.kt)",
+                                            "Dynamic Course Finish Time Predictor (Live ETA) (TrackingEngine.kt \u0026 RouteModels.kt)",
+                                            "Universal GPX 1.1 Exporter Engine (GpxExporter.kt)",
+                                            "Emergency Quick SOS Helper (EmergencyShareHelper.kt)",
+                                            "Hands-Free Audio Cue Updates (AudioCueManager.kt \u0026 TrackingManager.kt)",
+                                            "UI Peta \u0026 Tracking yang Disempurnakan (MapScreen.kt \u0026 SavedRoutesSheet.kt)"
+                                        ],
+                         "verification":  [
+                                              "testDebugUnitTest: BUILD SUCCESSFUL (33 unit tests \u0026 stress tests lulus 100%, 0 failures).",
+                                              "assembleDebug: BUILD SUCCESSFUL (app-debug.apk berhasil terkompilasi bebas error dalam 13 detik)."
+                                          ]
+                     },
+                     {
+                         "date":  "2026-11-11",
+                         "dateFormatted":  "11 Nov 2026",
+                         "title":  "🎯 Smart Pacing Assistant, Intelligent Off-Route Deviation Engine \u0026 Reverse Geocoding Resolver",
+                         "highlights":  [
+                                            "Mesin Navigasi Rute (RouteNavigationEngine.kt)",
+                                            "Target Pace Coach \u0026 Consistency Score (TrackingEngine.kt \u0026 RouteModels.kt)",
+                                            "Klien Reverse Geocoding \u0026 Address Resolver (GeocodingClient.kt)",
+                                            "Hands-Free Audio Coaching Updates (AudioCueManager.kt)",
+                                            "UI Peta \u0026 Tracking yang Disempurnakan (MapScreen.kt \u0026 RouteSettingsSheet.kt)",
+                                            "Live Lock Screen Notification (TrackingService.kt)"
+                                        ],
+                         "verification":  [
+                                              "testDebugUnitTest: BUILD SUCCESSFUL (26 unit test \u0026 stress test lulus 100%, 0 failures).",
+                                              "assembleDebug: BUILD SUCCESSFUL (app-debug.apk berhasil terkompilasi bebas error)."
+                                          ]
+                     },
+                     {
+                         "date":  "2026-11-03",
+                         "dateFormatted":  "3 Nov 2026",
+                         "title":  "🏃 Modern Running Tracking 2026: Intelligent Auto-Pause, Per-Km Splits \u0026 Hands-Free Audio Cues",
+                         "highlights":  [
+                                            "New TrackingEngine (Pure Kotlin)",
+                                            "Dynamic Per-Kilometer Splits (KmSplit)",
+                                            "Hands-Free Audio Cues (AudioCueManager)",
+                                            "UI Peta \u0026 Tracking yang Disempurnakan (MapScreen.kt)",
+                                            "Live Lock Screen Notification (TrackingService.kt)"
+                                        ],
+                         "verification":  [
+                                              "testDebugUnitTest: BUILD SUCCESSFUL (semua unit test \u0026 stress test lulus 100%, 0 warnings).",
+                                              "assembleDebug: BUILD SUCCESSFUL (app-debug.apk berhasil terkompilasi)."
+                                          ]
+                     },
+                     {
+                         "date":  "2026-10-29",
+                         "dateFormatted":  "29 Okt 2026",
+                         "title":  "🛡️ Panel Keselamatan Rute Kini Tampil di UI (+ Segmen per-km)",
+                         "highlights":  [
+                                            "Safety Score dipajang di layar",
+                                            "Segmentasi per-km (SafetyScorer.getSafetySegments)",
+                                            "Overlay peta warna per-segmen",
+                                            "Peringatan \"bagian paling sepi\""
+                                        ],
+                         "verification":  [
+                                              "Unit test baru SafetySegmentTest.kt (pemotongan 5 km, efek minimarket vs area kosong, modifier malam, konsistensi label classifyScore)."
+                                          ]
+                     },
+                     {
+                         "date":  "2026-10-21",
+                         "dateFormatted":  "21 Okt 2026",
+                         "title":  "Inisialisasi Otomatisasi \u0026 Peningkatan Kestabilan Rute",
+                         "highlights":  [
+                                            "Route Safety Indicator",
+                                            "Badge Keamanan di UI"
+                                        ],
+                         "verification":  [
+                                              "Unit test suite baru di SafetyAndHeuristicStressTest.kt lulus 100% (BUILD SUCCESSFUL in 14s).",
+                                              "APK Debug berhasil di-compile (BUILD SUCCESSFUL in 9s)."
+                                          ]
+                     }
+                 ]
+}

@@ -235,7 +235,8 @@
                     <a href="#keamanan" class="nav-link text-sm text-gray-300 hover:text-white transition-colors">Keamanan</a>
                     <a href="#perbandingan" class="nav-link text-sm text-gray-300 hover:text-white transition-colors">Perbandingan</a>
                     <a href="#cara-kerja" class="nav-link text-sm text-gray-300 hover:text-white transition-colors">Cara Kerja</a>
-                    <a href="#download" class="bg-primary hover:bg-primary-dark text-white px-5 py-2.5 rounded-full text-sm font-semibold transition-all hover:shadow-lg hover:shadow-primary/25">
+                    <a href="#pembaruan" class="nav-link text-sm text-gray-300 hover:text-white transition-colors">Update</a>
+                    <a href="downloads/routely.apk" download="Routely.apk" data-apk-link class="bg-primary hover:bg-primary-dark text-white px-5 py-2.5 rounded-full text-sm font-semibold transition-all hover:shadow-lg hover:shadow-primary/25">
                         ⬇ Download APK
                     </a>
                 </div>
@@ -256,7 +257,8 @@
                 <a href="#keamanan" class="block text-gray-300 hover:text-primary transition-colors py-2">Keamanan</a>
                 <a href="#perbandingan" class="block text-gray-300 hover:text-primary transition-colors py-2">Perbandingan</a>
                 <a href="#cara-kerja" class="block text-gray-300 hover:text-primary transition-colors py-2">Cara Kerja</a>
-                <a href="#download" class="block bg-primary text-white px-5 py-3 rounded-xl text-center font-semibold mt-2">
+                <a href="#pembaruan" class="block text-gray-300 hover:text-primary transition-colors py-2">Update</a>
+                <a href="downloads/routely.apk" download="Routely.apk" data-apk-link class="block bg-primary text-white px-5 py-3 rounded-xl text-center font-semibold mt-2">
                     ⬇ Download APK
                 </a>
             </div>
@@ -285,9 +287,16 @@
             <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
                 <!-- Left: Text -->
                 <div class="text-center lg:text-left">
-                    <div class="inline-flex items-center gap-2 bg-primary/10 border border-primary/20 rounded-full px-4 py-1.5 mb-6 animate-fade-in">
-                        <span class="w-2 h-2 bg-primary rounded-full animate-pulse"></span>
-                        <span class="text-primary text-sm font-medium">100% Gratis — Tanpa Paywall</span>
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 mb-6 animate-fade-in">
+                        <div class="inline-flex items-center gap-2 bg-primary/10 border border-primary/20 rounded-full px-4 py-1.5">
+                            <span class="w-2 h-2 bg-primary rounded-full animate-pulse"></span>
+                            <span class="text-primary text-sm font-medium">100% Gratis — Tanpa Paywall</span>
+                        </div>
+                        <a href="#pembaruan" class="inline-flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-white/10 rounded-full px-3.5 py-1.5 text-xs text-gray-300 transition-colors">
+                            <span class="text-accent font-semibold" id="hero-version-text">v1.0</span>
+                            <span class="text-gray-500">•</span>
+                            <span id="hero-updated-text">Sync Android Aktif</span>
+                        </a>
                     </div>
 
                     <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight mb-6 animate-slide-up">
@@ -301,9 +310,9 @@
                     </p>
 
                     <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-slide-up" style="animation-delay: 0.4s">
-                        <a href="downloads/routely.apk" download="Routely.apk" class="group bg-primary hover:bg-primary-dark text-white px-8 py-4 rounded-2xl font-bold text-lg transition-all hover:shadow-2xl hover:shadow-primary/25 flex items-center justify-center gap-3 animate-pulse-glow">
+                        <a href="downloads/routely.apk" download="Routely.apk" data-apk-link class="group bg-primary hover:bg-primary-dark text-white px-8 py-4 rounded-2xl font-bold text-lg transition-all hover:shadow-2xl hover:shadow-primary/25 flex items-center justify-center gap-3 animate-pulse-glow">
                             <svg class="w-6 h-6 group-hover:translate-y-1 transition-transform" fill="currentColor" viewBox="0 0 24 24"><path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/></svg>
-                            Download APK Gratis
+                            <span>Download APK Gratis <span class="text-sm font-normal opacity-80" id="hero-apk-size"></span></span>
                         </a>
                         <a href="#fitur" class="border border-white/20 hover:border-primary/50 text-white px-8 py-4 rounded-2xl font-semibold transition-all hover:bg-white/5 flex items-center justify-center gap-2">
                             Lihat Fitur
@@ -781,6 +790,75 @@
         </div>
     </section>
 
+    <!-- ==================== LIVE ANDROID RELEASES / CHANGELOG ==================== -->
+    <section id="pembaruan" class="py-24 relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-dark via-dark-card/40 to-dark pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="text-center mb-12 reveal">
+                <div class="inline-flex items-center gap-2 bg-primary/10 border border-primary/20 rounded-full px-4 py-1 mb-4">
+                    <span class="w-2 h-2 bg-primary rounded-full animate-pulse"></span>
+                    <span class="text-primary text-xs font-semibold uppercase tracking-wider">Auto-Sync dari Proyek Android</span>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-bold mt-2">Rilis & <span class="gradient-text">Pembaruan Terbaru</span></h2>
+                <p class="text-gray-400 mt-3 max-w-2xl mx-auto text-sm sm:text-base">
+                    Versi APK, catatan pembaruan, dan hasil pengujian ditarik otomatis dari versi Routely Android terbaru.
+                </p>
+            </div>
+
+            <!-- Metadata bar -->
+            <div class="glass-card rounded-2xl p-4 sm:p-6 mb-8 reveal">
+                <div class="grid grid-cols-2 lg:grid-cols-5 gap-4 text-center sm:text-left">
+                    <div>
+                        <div class="text-xs text-gray-500">Versi Aktif</div>
+                        <div class="font-bold text-primary mt-0.5" id="sync-version">v1.0 (Build 1)</div>
+                    </div>
+                    <div>
+                        <div class="text-xs text-gray-500">Tanggal Build APK</div>
+                        <div class="font-semibold text-white mt-0.5 text-sm" id="sync-built-at">Memuat...</div>
+                    </div>
+                    <div>
+                        <div class="text-xs text-gray-500">Ukuran & Tipe</div>
+                        <div class="font-semibold text-white mt-0.5 text-sm" id="sync-apk-meta">Memuat...</div>
+                    </div>
+                    <div>
+                        <div class="text-xs text-gray-500">Kompatibilitas</div>
+                        <div class="font-semibold text-white mt-0.5 text-sm" id="sync-min-android">Android 8.0+</div>
+                    </div>
+                    <div class="col-span-2 lg:col-span-1">
+                        <div class="text-xs text-gray-500">Checksum SHA-256</div>
+                        <div class="font-mono text-xs text-accent mt-1 truncate" id="sync-sha256">Memuat...</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Latest Release Highlight -->
+            <div id="latest-release-card" class="glass-card rounded-3xl p-6 sm:p-8 border border-primary/25 mb-8 reveal">
+                <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+                    <span class="inline-flex items-center gap-2 bg-primary/15 text-primary text-xs font-bold px-3 py-1 rounded-full">
+                        🚀 RILIS TERBARU
+                    </span>
+                    <span class="text-xs text-gray-400 font-medium" id="latest-release-date">Memuat tanggal...</span>
+                </div>
+                <h3 class="text-xl sm:text-2xl font-bold text-white mb-4" id="latest-release-title">Memuat data versi terbaru Routely...</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <div class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-3">Sorotan Fitur Baru</div>
+                        <ul class="space-y-2 text-sm text-gray-300" id="latest-release-highlights"></ul>
+                    </div>
+                    <div>
+                        <div class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-3">Verifikasi Build & Stress Test</div>
+                        <ul class="space-y-2 text-sm text-primary" id="latest-release-verification"></ul>
+                        <div class="mt-4 pt-4 border-t border-white/10 text-xs text-gray-500" id="sync-timestamp-note"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Previous Releases -->
+            <div id="release-history-grid" class="grid md:grid-cols-2 gap-6 reveal"></div>
+        </div>
+    </section>
+
     <!-- ==================== DOWNLOAD CTA ==================== -->
     <section id="download" class="py-24 relative overflow-hidden">
         <!-- Background -->
@@ -800,19 +878,19 @@
 
                 <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
                     <!-- Primary APK Download -->
-                    <a href="downloads/routely.apk" download="Routely.apk" id="download-btn" class="group bg-primary hover:bg-primary-dark text-white px-10 py-5 rounded-2xl font-bold text-lg transition-all hover:shadow-2xl hover:shadow-primary/30 flex items-center justify-center gap-3 animate-pulse-glow">
+                    <a href="downloads/routely.apk" download="Routely.apk" data-apk-link id="download-btn" class="group bg-primary hover:bg-primary-dark text-white px-10 py-5 rounded-2xl font-bold text-lg transition-all hover:shadow-2xl hover:shadow-primary/30 flex items-center justify-center gap-3 animate-pulse-glow">
                         <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/></svg>
                         <div class="text-left">
-                            <div class="text-xs opacity-75">Download</div>
+                            <div class="text-xs opacity-75" id="download-btn-sub">Download Versi Terbaru</div>
                             <div>APK untuk Android</div>
                         </div>
                     </a>
 
                     <!-- GitHub link -->
-                    <a href="#" class="border border-white/20 hover:border-white/40 text-white px-10 py-5 rounded-2xl font-semibold transition-all hover:bg-white/5 flex items-center justify-center gap-3">
+                    <a href="https://github.com/DoramiDoraNobi/routely-web" target="_blank" rel="noopener noreferrer" class="border border-white/20 hover:border-white/40 text-white px-10 py-5 rounded-2xl font-semibold transition-all hover:bg-white/5 flex items-center justify-center gap-3">
                         <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
                         <div class="text-left">
-                            <div class="text-xs opacity-75">Source Code</div>
+                            <div class="text-xs opacity-75">Repository</div>
                             <div>GitHub</div>
                         </div>
                     </a>
@@ -822,15 +900,15 @@
                 <div class="flex flex-wrap justify-center gap-4 text-xs text-gray-500">
                     <span class="flex items-center gap-1">
                         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.6 11.48l1.34-2.33c.07-.12.04-.27-.08-.34s-.27-.04-.34.08l-1.36 2.36C15.78 10.5 14.44 10.1 13 10.1c-1.44 0-2.78.4-4.16 1.15l-1.36-2.36c-.07-.12-.22-.15-.34-.08-.12.07-.15.22-.08.34l1.34 2.33C5.55 13.18 3.76 16.07 3.5 19.5h17c-.26-3.43-2.05-6.32-4.9-8.02M8.5 16.5c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1m7 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1"/></svg>
-                        Android 7.0+
+                        <span id="req-min-android">Android 8.0+</span>
                     </span>
                     <span class="flex items-center gap-1">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-                        ~71 MB
+                        <span id="req-apk-size">~69 MB</span>
                     </span>
                     <span class="flex items-center gap-1">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
-                        Open Source
+                        <span id="req-version">v1.0 (Build 1)</span>
                     </span>
                     <span class="flex items-center gap-1">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
@@ -938,9 +1016,9 @@
                     <h4 class="font-semibold text-sm mb-4">Resource</h4>
                     <ul class="space-y-2 text-sm text-gray-400">
                         <li><a href="#download" class="hover:text-primary transition-colors">Download APK</a></li>
-                        <li><a href="#" class="hover:text-primary transition-colors">Changelog</a></li>
-                        <li><a href="#" class="hover:text-primary transition-colors">GitHub</a></li>
-                        <li><a href="#" class="hover:text-primary transition-colors">Kebijakan Privasi</a></li>
+                        <li><a href="#pembaruan" class="hover:text-primary transition-colors">Changelog</a></li>
+                        <li><a href="https://github.com/DoramiDoraNobi/routely-web" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors">GitHub</a></li>
+                        <li><a href="#keamanan" class="hover:text-primary transition-colors">Keamanan Rute</a></li>
                     </ul>
                 </div>
 
@@ -1073,6 +1151,129 @@
         }, { threshold: 0.5 });
 
         if (scoreDisplay) scoreObserver.observe(scoreDisplay);
+
+        // ===== AUTO-SYNC ANDROID VERSION & CHANGELOG =====
+        function setText(id, value) {
+            const el = document.getElementById(id);
+            if (el && value !== undefined && value !== null) {
+                el.textContent = value;
+            }
+        }
+
+        function createListItem(text, icon) {
+            const li = document.createElement('li');
+            li.className = 'flex items-start gap-2';
+
+            const iconSpan = document.createElement('span');
+            iconSpan.className = 'flex-shrink-0 mt-0.5';
+            iconSpan.textContent = icon;
+
+            const textSpan = document.createElement('span');
+            textSpan.textContent = text;
+
+            li.appendChild(iconSpan);
+            li.appendChild(textSpan);
+            return li;
+        }
+
+        async function loadAndroidVersionData() {
+            try {
+                const res = await fetch('version.json?t=' + Date.now(), { cache: 'no-store' });
+                if (!res.ok) throw new Error('HTTP ' + res.status);
+                const data = await res.json();
+
+                const app = data.app || {};
+                const apk = data.apk || {};
+                const latest = data.latestRelease || {};
+                const releases = Array.isArray(data.releases) ? data.releases : [];
+
+                // Hero & download links
+                setText('hero-version-text', app.displayVersion || 'v1.0');
+                setText('hero-updated-text', latest.dateFormatted ? ('Update ' + latest.dateFormatted) : 'Versi Terbaru');
+                if (apk.sizeFormatted) {
+                    setText('hero-apk-size', '(' + apk.sizeFormatted + ')');
+                }
+
+                document.querySelectorAll('[data-apk-link]').forEach(link => {
+                    if (apk.downloadUrl) link.setAttribute('href', apk.downloadUrl);
+                    if (apk.fileName) link.setAttribute('download', apk.fileName);
+                });
+
+                setText('download-btn-sub', (app.displayVersion || 'v1.0') + ' • ' + (apk.sizeFormatted || 'APK'));
+                setText('req-min-android', app.minAndroid || 'Android 8.0+');
+                setText('req-apk-size', apk.sizeFormatted || '~69 MB');
+                setText('req-version', app.displayVersion || 'v1.0');
+
+                // Metadata bar
+                setText('sync-version', app.displayVersion || 'v1.0 (Build 1)');
+                setText('sync-built-at', apk.builtAtFormatted || '-');
+                setText('sync-apk-meta', (apk.sizeFormatted || '-') + ' (' + (apk.buildType || 'debug').toUpperCase() + ')');
+                setText('sync-min-android', app.minAndroid || 'Android 8.0+');
+                setText('sync-sha256', apk.sha256Short ? (apk.sha256Short + '...') : '-');
+
+                // Latest release highlight
+                setText('latest-release-date', latest.dateFormatted || latest.date || '-');
+                setText('latest-release-title', latest.title || 'Pembaruan Terbaru Routely');
+                setText('sync-timestamp-note', data.syncedAtFormatted ? ('Terakhir disinkronkan: ' + data.syncedAtFormatted) : '');
+
+                const hlList = document.getElementById('latest-release-highlights');
+                if (hlList) {
+                    hlList.innerHTML = '';
+                    (latest.highlights || []).forEach(item => {
+                        hlList.appendChild(createListItem(item, '✨'));
+                    });
+                }
+
+                const verList = document.getElementById('latest-release-verification');
+                if (verList) {
+                    verList.innerHTML = '';
+                    const verItems = latest.verification || [];
+                    if (verItems.length > 0) {
+                        verItems.forEach(item => verList.appendChild(createListItem(item, '✅')));
+                    } else {
+                        verList.appendChild(createListItem('APK siap diunduh dan diinstal.', '✅'));
+                    }
+                }
+
+                // Older releases
+                const historyGrid = document.getElementById('release-history-grid');
+                if (historyGrid) {
+                    historyGrid.innerHTML = '';
+                    releases.slice(1, 5).forEach(rel => {
+                        const card = document.createElement('div');
+                        card.className = 'glass-card rounded-2xl p-6 hover:border-primary/25 transition-colors';
+
+                        const header = document.createElement('div');
+                        header.className = 'flex items-center justify-between gap-2 mb-3';
+
+                        const dateBadge = document.createElement('span');
+                        dateBadge.className = 'text-xs font-semibold bg-white/5 text-accent px-2.5 py-1 rounded-full';
+                        dateBadge.textContent = rel.dateFormatted || rel.date;
+                        header.appendChild(dateBadge);
+
+                        const titleEl = document.createElement('h4');
+                        titleEl.className = 'font-bold text-white text-base mb-3';
+                        titleEl.textContent = rel.title;
+
+                        const ul = document.createElement('ul');
+                        ul.className = 'space-y-1.5 text-xs text-gray-400';
+                        (rel.highlights || []).slice(0, 4).forEach(h => {
+                            ul.appendChild(createListItem(h, '•'));
+                        });
+
+                        card.appendChild(header);
+                        card.appendChild(titleEl);
+                        card.appendChild(ul);
+                        historyGrid.appendChild(card);
+                    });
+                }
+            } catch (err) {
+                console.warn('Gagal memuat version.json:', err);
+                setText('hero-updated-text', 'Versi Android Tersedia');
+            }
+        }
+
+        loadAndroidVersionData();
     </script>
 
 </body>
