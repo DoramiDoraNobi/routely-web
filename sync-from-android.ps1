@@ -217,11 +217,43 @@ $payload = [ordered]@{
 }
 
 $jsonPath = Join-Path $WebsiteDir "version.json"
-$jsonText = $payload | ConvertTo-Json -Depth 6
 $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
-[System.IO.File]::WriteAllText($jsonPath, $jsonText, $utf8NoBom)
 
-Write-Output "Synced version.json -> v$versionName (Build $versionCode), APK: $($newestApk.Type) ($sizeMb, updated=$apkUpdated), Releases: $($releases.Count)"
+# Skip rewriting version.json if app/apk/releases content did not change (prevents noisy commits)
+$coreNew = [ordered]@{
+    app           = $payload.app
+    apk           = $payload.apk
+    totalReleases = $payload.totalReleases
+    latestRelease = $payload.latestRelease
+    releases      = $payload.releases
+} | ConvertTo-Json -Depth 6
+
+$shouldWriteJson = $true
+if (Test-Path $jsonPath) {
+    try {
+        $existingObj = [System.IO.File]::ReadAllText($jsonPath, [System.Text.Encoding]::UTF8) | ConvertFrom-Json
+        $coreOld = [ordered]@{
+            app           = $existingObj.app
+            apk           = $existingObj.apk
+            totalReleases = $existingObj.totalReleases
+            latestRelease = $existingObj.latestRelease
+            releases      = $existingObj.releases
+        } | ConvertTo-Json -Depth 6
+        if ($coreNew -eq $coreOld) {
+            $shouldWriteJson = $false
+        }
+    } catch {
+        $shouldWriteJson = $true
+    }
+}
+
+if ($shouldWriteJson) {
+    $jsonText = $payload | ConvertTo-Json -Depth 6
+    [System.IO.File]::WriteAllText($jsonPath, $jsonText, $utf8NoBom)
+    Write-Output "Synced version.json -> v$versionName (Build $versionCode), APK: $($newestApk.Type) ($sizeMb, updated=$apkUpdated), Releases: $($releases.Count)"
+} else {
+    Write-Output "No Android changes detected -> v$versionName (Build $versionCode), APK: $($newestApk.Type) ($sizeMb, updated=$apkUpdated), Releases: $($releases.Count)"
+}
 
 # 5. Optional auto-push to GitHub Pages repo
 if ($PushToGitHub) {
